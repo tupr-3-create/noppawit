@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>กิจกรรมและเกียรติบัตร | Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{navy:'#12284c'},fontFamily:{sans:['Prompt','sans-serif']}}}}</script>
+</head>
+<body class="font-sans text-slate-700 bg-slate-50 flex flex-col min-h-screen">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="bg-white shadow-sm sticky top-0 z-40">
+ <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="index.html" class="text-xl font-bold text-navy">สมชาย <span class="text-sky-500">Portfolio</span></a>
+  <div class="hidden md:flex gap-6 text-sm"><a href="index.html" class="text-slate-600 hover:text-navy py-1">หน้าแรก</a><a href="about.html" class="text-slate-600 hover:text-navy py-1">ประวัติส่วนตัว</a><a href="projects.html" class="text-slate-600 hover:text-navy py-1">ผลงาน</a><a href="activities.html" class="text-sky-600 font-semibold border-b-2 border-sky-500 py-1">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="text-slate-600 hover:text-navy py-1">ติดต่อ</a></div>
+  <button id="menuBtn" class="md:hidden text-2xl text-navy" aria-label="เมนู">☰</button>
+ </nav>
+ <div id="mobileMenu" class="hidden md:hidden border-t bg-white"><a href="index.html" class="block px-4 py-2 text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-2 text-slate-700">ประวัติส่วนตัว</a><a href="projects.html" class="block px-4 py-2 text-slate-700">ผลงาน</a><a href="activities.html" class="block px-4 py-2 text-sky-600 font-semibold">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="block px-4 py-2 text-slate-700">ติดต่อ</a></div>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 py-12">
+ <h1 class="text-3xl font-bold text-navy mb-8">กิจกรรมและเกียรติบัตร</h1>
+ <h2 class="text-xl font-semibold text-navy mb-4">แกลเลอรีกิจกรรม</h2>
+ <div class="grid grid-cols-2 md:grid-cols-3 gap-4"><figure class="lb cursor-zoom-in overflow-hidden rounded-xl relative group"><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 1 (ค่ายวิชาการ): images/activity-1.jpg -->
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80" alt="ค่ายวิชาการ" class="w-full aspect-square object-cover group-hover:scale-105 transition" loading="lazy" ><figcaption class="absolute bottom-0 inset-x-0 bg-black/50 text-white text-xs p-2">ค่ายวิชาการ</figcaption></figure><figure class="lb cursor-zoom-in overflow-hidden rounded-xl relative group"><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 2 (กิจกรรมกลุ่ม): images/activity-2.jpg -->
+<img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=700&q=80" alt="กิจกรรมกลุ่ม" class="w-full aspect-square object-cover group-hover:scale-105 transition" loading="lazy" ><figcaption class="absolute bottom-0 inset-x-0 bg-black/50 text-white text-xs p-2">กิจกรรมกลุ่ม</figcaption></figure><figure class="lb cursor-zoom-in overflow-hidden rounded-xl relative group"><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 3 (จิตอาสา): images/activity-3.jpg -->
+<img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?auto=format&fit=crop&w=700&q=80" alt="จิตอาสา" class="w-full aspect-square object-cover group-hover:scale-105 transition" loading="lazy" ><figcaption class="absolute bottom-0 inset-x-0 bg-black/50 text-white text-xs p-2">จิตอาสา</figcaption></figure><figure class="lb cursor-zoom-in overflow-hidden rounded-xl relative group"><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 4 (อบรมสัมมนา): images/activity-4.jpg -->
+<img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80" alt="อบรมสัมมนา" class="w-full aspect-square object-cover group-hover:scale-105 transition" loading="lazy" ><figcaption class="absolute bottom-0 inset-x-0 bg-black/50 text-white text-xs p-2">อบรมสัมมนา</figcaption></figure><figure class="lb cursor-zoom-in overflow-hidden rounded-xl relative group"><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 5 (กิจกรรมในห้องเรียน): images/activity-5.jpg -->
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=700&q=80" alt="กิจกรรมในห้องเรียน" class="w-full aspect-square object-cover group-hover:scale-105 transition" loading="lazy" ><figcaption class="absolute bottom-0 inset-x-0 bg-black/50 text-white text-xs p-2">กิจกรรมในห้องเรียน</figcaption></figure><figure class="lb cursor-zoom-in overflow-hidden rounded-xl relative group"><!-- เปลี่ยนเป็นรูปกิจกรรมที่ 6 (พิธีมอบรางวัล): images/activity-6.jpg -->
+<img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=80" alt="พิธีมอบรางวัล" class="w-full aspect-square object-cover group-hover:scale-105 transition" loading="lazy" ><figcaption class="absolute bottom-0 inset-x-0 bg-black/50 text-white text-xs p-2">พิธีมอบรางวัล</figcaption></figure></div>
+ <h2 class="text-xl font-semibold text-navy mt-12 mb-4">เกียรติบัตร</h2>
+ <div class="grid grid-cols-2 md:grid-cols-4 gap-5"><figure class="lb cursor-zoom-in bg-white p-2 rounded-xl shadow hover:shadow-lg transition"><!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 1 (เหรียญทองโครงงานวิทยาศาสตร์): images/certificate-1.jpg -->
+<img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=80" alt="เหรียญทองโครงงานวิทยาศาสตร์" class="w-full aspect-[4/3] object-cover rounded-lg" loading="lazy" ><figcaption class="text-sm text-center text-navy mt-2">เหรียญทองโครงงานวิทยาศาสตร์</figcaption></figure><figure class="lb cursor-zoom-in bg-white p-2 rounded-xl shadow hover:shadow-lg transition"><!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 2 (ชนะเลิศการออกแบบโปสเตอร์): images/certificate-2.jpg -->
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=700&q=80" alt="ชนะเลิศการออกแบบโปสเตอร์" class="w-full aspect-[4/3] object-cover rounded-lg" loading="lazy" ><figcaption class="text-sm text-center text-navy mt-2">ชนะเลิศการออกแบบโปสเตอร์</figcaption></figure><figure class="lb cursor-zoom-in bg-white p-2 rounded-xl shadow hover:shadow-lg transition"><!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 3 (ผ่านการอบรมค่ายวิชาการ): images/certificate-3.jpg -->
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=80" alt="ผ่านการอบรมค่ายวิชาการ" class="w-full aspect-[4/3] object-cover rounded-lg" loading="lazy" ><figcaption class="text-sm text-center text-navy mt-2">ผ่านการอบรมค่ายวิชาการ</figcaption></figure><figure class="lb cursor-zoom-in bg-white p-2 rounded-xl shadow hover:shadow-lg transition"><!-- เปลี่ยนเป็นรูปเกียรติบัตรที่ 4 (เกียรติบัตรจิตอาสา): images/certificate-4.jpg -->
+<img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=700&q=80" alt="เกียรติบัตรจิตอาสา" class="w-full aspect-[4/3] object-cover rounded-lg" loading="lazy" ><figcaption class="text-sm text-center text-navy mt-2">เกียรติบัตรจิตอาสา</figcaption></figure></div>
+</section>
+<div id="lightbox" class="hidden fixed inset-0 z-50 bg-black/90 flex flex-col items-center justify-center p-4 cursor-zoom-out">
+ <img id="lbImg" src="" alt="" class="max-h-[85vh] max-w-full rounded-lg object-contain"><p id="lbCap" class="text-white mt-3"></p>
+</div>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy text-slate-300 mt-16">
+ <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+  <div><p class="text-white font-semibold">นายสมชาย ใจดี</p><p>โรงเรียนตัวอย่างวิทยา | พอร์ตโฟลิโอ TCAS</p></div>
+  <div class="flex gap-4"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div>
+ </div>
+ <p class="text-center text-xs py-3 border-t border-white/10">© 2026 Somchai Jaidee. All rights reserved.</p>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('mobileMenu').classList.toggle('hidden');
+document.querySelectorAll('img').forEach(i=>i.addEventListener('error',()=>{if(!i.dataset.f){i.dataset.f=1;i.src='https://placehold.co/800x600/e2e8f0/12284c?text=Image'}}));
+const lb=document.getElementById('lightbox');
+document.querySelectorAll('.lb').forEach(f=>f.onclick=()=>{const i=f.querySelector('img');lbImg.src=i.src.replace(/w=\d+/,'w=1600');lbImg.alt=i.alt;lbCap.textContent=i.alt;lb.classList.remove('hidden');});
+lb.onclick=()=>lb.classList.add('hidden');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.add('hidden')});
+</script>
+</body>
+</html>

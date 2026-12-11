@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ติดต่อ | Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{navy:'#12284c'},fontFamily:{sans:['Prompt','sans-serif']}}}}</script>
+</head>
+<body class="font-sans text-slate-700 bg-slate-50 flex flex-col min-h-screen">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="bg-white shadow-sm sticky top-0 z-40">
+ <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="index.html" class="text-xl font-bold text-navy">สมชาย <span class="text-sky-500">Portfolio</span></a>
+  <div class="hidden md:flex gap-6 text-sm"><a href="index.html" class="text-slate-600 hover:text-navy py-1">หน้าแรก</a><a href="about.html" class="text-slate-600 hover:text-navy py-1">ประวัติส่วนตัว</a><a href="projects.html" class="text-slate-600 hover:text-navy py-1">ผลงาน</a><a href="activities.html" class="text-slate-600 hover:text-navy py-1">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="text-sky-600 font-semibold border-b-2 border-sky-500 py-1">ติดต่อ</a></div>
+  <button id="menuBtn" class="md:hidden text-2xl text-navy" aria-label="เมนู">☰</button>
+ </nav>
+ <div id="mobileMenu" class="hidden md:hidden border-t bg-white"><a href="index.html" class="block px-4 py-2 text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-2 text-slate-700">ประวัติส่วนตัว</a><a href="projects.html" class="block px-4 py-2 text-slate-700">ผลงาน</a><a href="activities.html" class="block px-4 py-2 text-slate-700">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="block px-4 py-2 text-sky-600 font-semibold">ติดต่อ</a></div>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 py-12">
+ <h1 class="text-3xl font-bold text-navy mb-8">ติดต่อฉัน</h1>
+ <div class="grid md:grid-cols-2 gap-10">
+  <div>
+   <ul class="space-y-3"><li class="flex items-center gap-4 bg-white rounded-xl p-4 shadow"><span class="text-2xl">✉️</span><div><p class="text-xs text-slate-500">อีเมล</p><p class="font-medium text-navy">somchai.jaidee@example.com</p></div></li><li class="flex items-center gap-4 bg-white rounded-xl p-4 shadow"><span class="text-2xl">📞</span><div><p class="text-xs text-slate-500">โทรศัพท์</p><p class="font-medium text-navy">081-234-5678</p></div></li><li class="flex items-center gap-4 bg-white rounded-xl p-4 shadow"><span class="text-2xl">💬</span><div><p class="text-xs text-slate-500">Line ID</p><p class="font-medium text-navy">@somchai.j</p></div></li><li class="flex items-center gap-4 bg-white rounded-xl p-4 shadow"><span class="text-2xl">📷</span><div><p class="text-xs text-slate-500">Instagram</p><p class="font-medium text-navy">@somchai.portfolio</p></div></li></ul>
+   <div class="mt-6 bg-white rounded-xl p-5 shadow flex items-center gap-5">
+    <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png -->
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://line.me/ti/p/~somchai.j" alt="QR Code Line" class="w-32 h-32 object-contain">
+    <p class="text-sm">สแกน QR Code เพื่อเพิ่มเพื่อนทาง Line</p>
+   </div>
+  </div>
+  <form id="cform" class="bg-white rounded-2xl p-6 shadow space-y-4">
+   <h2 class="text-xl font-semibold text-navy">ส่งข้อความถึงฉัน</h2>
+   <div><label class="text-sm">ชื่อ</label><input required type="text" class="w-full mt-1 border rounded-lg px-3 py-2 focus:outline-sky-500"></div>
+   <div><label class="text-sm">อีเมล</label><input required type="email" class="w-full mt-1 border rounded-lg px-3 py-2 focus:outline-sky-500"></div>
+   <div><label class="text-sm">ข้อความ</label><textarea required rows="5" class="w-full mt-1 border rounded-lg px-3 py-2 focus:outline-sky-500"></textarea></div>
+   <button class="w-full bg-navy text-white py-3 rounded-lg font-semibold hover:bg-sky-700">ส่งข้อความ</button>
+   <p id="ok" class="hidden text-green-600 text-sm text-center">ส่งข้อความเรียบร้อยแล้ว ขอบคุณครับ 🙏</p>
+  </form>
+ </div>
+</section>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy text-slate-300 mt-16">
+ <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+  <div><p class="text-white font-semibold">นายสมชาย ใจดี</p><p>โรงเรียนตัวอย่างวิทยา | พอร์ตโฟลิโอ TCAS</p></div>
+  <div class="flex gap-4"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div>
+ </div>
+ <p class="text-center text-xs py-3 border-t border-white/10">© 2026 Somchai Jaidee. All rights reserved.</p>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('mobileMenu').classList.toggle('hidden');
+document.querySelectorAll('img').forEach(i=>i.addEventListener('error',()=>{if(!i.dataset.f){i.dataset.f=1;i.src='https://placehold.co/800x600/e2e8f0/12284c?text=Image'}}));
+cform.onsubmit=e=>{e.preventDefault();ok.classList.remove('hidden');cform.reset();};
+</script>
+</body>
+</html>

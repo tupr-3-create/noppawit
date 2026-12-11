@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผลงาน | Student Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{colors:{navy:'#12284c'},fontFamily:{sans:['Prompt','sans-serif']}}}}</script>
+</head>
+<body class="font-sans text-slate-700 bg-slate-50 flex flex-col min-h-screen">
+<!-- ===== Navbar (เหมือนกันทุกหน้า) ===== -->
+<header class="bg-white shadow-sm sticky top-0 z-40">
+ <nav class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+  <a href="index.html" class="text-xl font-bold text-navy">สมชาย <span class="text-sky-500">Portfolio</span></a>
+  <div class="hidden md:flex gap-6 text-sm"><a href="index.html" class="text-slate-600 hover:text-navy py-1">หน้าแรก</a><a href="about.html" class="text-slate-600 hover:text-navy py-1">ประวัติส่วนตัว</a><a href="projects.html" class="text-sky-600 font-semibold border-b-2 border-sky-500 py-1">ผลงาน</a><a href="activities.html" class="text-slate-600 hover:text-navy py-1">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="text-slate-600 hover:text-navy py-1">ติดต่อ</a></div>
+  <button id="menuBtn" class="md:hidden text-2xl text-navy" aria-label="เมนู">☰</button>
+ </nav>
+ <div id="mobileMenu" class="hidden md:hidden border-t bg-white"><a href="index.html" class="block px-4 py-2 text-slate-700">หน้าแรก</a><a href="about.html" class="block px-4 py-2 text-slate-700">ประวัติส่วนตัว</a><a href="projects.html" class="block px-4 py-2 text-sky-600 font-semibold">ผลงาน</a><a href="activities.html" class="block px-4 py-2 text-slate-700">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="block px-4 py-2 text-slate-700">ติดต่อ</a></div>
+</header>
+<main class="flex-1">
+<section class="max-w-6xl mx-auto px-4 py-12">
+ <h1 class="text-3xl font-bold text-navy mb-6">ผลงานและโครงงาน</h1>
+ <div id="filters" class="flex flex-wrap gap-2 mb-8">
+  <button data-f="all" class="fbtn px-4 py-2 rounded-full bg-navy text-white text-sm">ทั้งหมด</button>
+  <button data-f="วิชาการ" class="fbtn px-4 py-2 rounded-full bg-white text-navy border text-sm">วิชาการ</button>
+  <button data-f="กิจกรรม/สร้างสรรค์" class="fbtn px-4 py-2 rounded-full bg-white text-navy border text-sm">กิจกรรม/สร้างสรรค์</button>
+ </div>
+ <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"><article class="proj bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden flex flex-col" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานที่ 1: images/project-1.jpg -->
+<img src="https://images.unsplash.com/photo-1532094349884?auto=format&fit=crop&w=800&q=80" alt="โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม" class="w-full aspect-video object-cover" loading="lazy" >
+<div class="p-4 flex flex-col flex-1"><span class="text-xs text-sky-600 font-medium">วิชาการ</span><h3 class="font-semibold text-navy mt-1">โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม</h3>
+<button class="mt-auto pt-4 text-left text-sky-600 text-sm hover:underline" data-i="0">ดูรายละเอียด →</button></div></article><article class="proj bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden flex flex-col" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานที่ 2: images/project-2.jpg -->
+<img src="https://images.unsplash.com/photo-1517694712202?auto=format&fit=crop&w=800&q=80" alt="แอปพลิเคชันจัดการขยะในโรงเรียน" class="w-full aspect-video object-cover" loading="lazy" >
+<div class="p-4 flex flex-col flex-1"><span class="text-xs text-sky-600 font-medium">วิชาการ</span><h3 class="font-semibold text-navy mt-1">แอปพลิเคชันจัดการขยะในโรงเรียน</h3>
+<button class="mt-auto pt-4 text-left text-sky-600 text-sm hover:underline" data-i="1">ดูรายละเอียด →</button></div></article><article class="proj bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden flex flex-col" data-cat="วิชาการ">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานที่ 3: images/project-3.jpg -->
+<img src="https://images.unsplash.com/photo-1456513080510?auto=format&fit=crop&w=800&q=80" alt="งานวิจัย: พฤติกรรมการอ่านของวัยรุ่น" class="w-full aspect-video object-cover" loading="lazy" >
+<div class="p-4 flex flex-col flex-1"><span class="text-xs text-sky-600 font-medium">วิชาการ</span><h3 class="font-semibold text-navy mt-1">งานวิจัย: พฤติกรรมการอ่านของวัยรุ่น</h3>
+<button class="mt-auto pt-4 text-left text-sky-600 text-sm hover:underline" data-i="2">ดูรายละเอียด →</button></div></article><article class="proj bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden flex flex-col" data-cat="กิจกรรม/สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานที่ 4: images/project-4.jpg -->
+<img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=80" alt="ค่ายอาสาพัฒนาชุมชน" class="w-full aspect-video object-cover" loading="lazy" >
+<div class="p-4 flex flex-col flex-1"><span class="text-xs text-sky-600 font-medium">กิจกรรม/สร้างสรรค์</span><h3 class="font-semibold text-navy mt-1">ค่ายอาสาพัฒนาชุมชน</h3>
+<button class="mt-auto pt-4 text-left text-sky-600 text-sm hover:underline" data-i="3">ดูรายละเอียด →</button></div></article><article class="proj bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden flex flex-col" data-cat="กิจกรรม/สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานที่ 5: images/project-5.jpg -->
+<img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80" alt="ออกแบบโปสเตอร์รณรงค์ลดโลกร้อน" class="w-full aspect-video object-cover" loading="lazy" >
+<div class="p-4 flex flex-col flex-1"><span class="text-xs text-sky-600 font-medium">กิจกรรม/สร้างสรรค์</span><h3 class="font-semibold text-navy mt-1">ออกแบบโปสเตอร์รณรงค์ลดโลกร้อน</h3>
+<button class="mt-auto pt-4 text-left text-sky-600 text-sm hover:underline" data-i="4">ดูรายละเอียด →</button></div></article><article class="proj bg-white rounded-xl shadow hover:shadow-lg transition overflow-hidden flex flex-col" data-cat="กิจกรรม/สร้างสรรค์">
+<!-- เปลี่ยนเป็นรูปหน้าปกผลงานที่ 6: images/project-6.jpg -->
+<img src="https://images.unsplash.com/photo-1519389950473?auto=format&fit=crop&w=800&q=80" alt="ทีมแข่งขันโครงงานนวัตกรรม" class="w-full aspect-video object-cover" loading="lazy" >
+<div class="p-4 flex flex-col flex-1"><span class="text-xs text-sky-600 font-medium">กิจกรรม/สร้างสรรค์</span><h3 class="font-semibold text-navy mt-1">ทีมแข่งขันโครงงานนวัตกรรม</h3>
+<button class="mt-auto pt-4 text-left text-sky-600 text-sm hover:underline" data-i="5">ดูรายละเอียด →</button></div></article></div>
+</section>
+<!-- Modal -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/70 flex items-center justify-center p-4">
+ <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto relative">
+  <button id="mClose" class="absolute top-3 right-3 bg-white/90 rounded-full w-9 h-9 text-xl shadow">✕</button>
+  <!-- เปลี่ยนเป็นรูปภาพประกอบขนาดใหญ่ของผลงาน (ใน Modal) แก้ที่ตัวแปร projects ด้านล่าง: images/project-N-large.jpg -->
+  <img id="mImg" src="" alt="" class="w-full aspect-video object-cover rounded-t-2xl">
+  <div class="p-6"><span id="mCat" class="text-xs text-sky-600 font-medium"></span><h2 id="mTitle" class="text-2xl font-bold text-navy mt-1"></h2><p id="mDesc" class="mt-3 leading-relaxed"></p></div>
+ </div>
+</div>
+</main>
+<!-- ===== Footer (เหมือนกันทุกหน้า) ===== -->
+<footer class="bg-navy text-slate-300 mt-16">
+ <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between gap-4 text-sm">
+  <div><p class="text-white font-semibold">นายสมชาย ใจดี</p><p>โรงเรียนตัวอย่างวิทยา | พอร์ตโฟลิโอ TCAS</p></div>
+  <div class="flex gap-4"><a href="index.html" class="hover:text-white">หน้าแรก</a><a href="about.html" class="hover:text-white">ประวัติส่วนตัว</a><a href="projects.html" class="hover:text-white">ผลงาน</a><a href="activities.html" class="hover:text-white">กิจกรรม/เกียรติบัตร</a><a href="contact.html" class="hover:text-white">ติดต่อ</a></div>
+ </div>
+ <p class="text-center text-xs py-3 border-t border-white/10">© 2026 Somchai Jaidee. All rights reserved.</p>
+</footer>
+<script>
+document.getElementById('menuBtn').onclick=()=>document.getElementById('mobileMenu').classList.toggle('hidden');
+document.querySelectorAll('img').forEach(i=>i.addEventListener('error',()=>{if(!i.dataset.f){i.dataset.f=1;i.src='https://placehold.co/800x600/e2e8f0/12284c?text=Image'}}));
+const projects=[{"t": "โครงงานวิทยาศาสตร์: น้ำยาล้างจานจากเปลือกส้ม", "c": "วิชาการ", "d": "โครงงานสิ่งแวดล้อมระดับชาติ ศึกษาการสกัดสารจากเปลือกส้มเพื่อทำน้ำยาล้างจานที่ย่อยสลายได้ ได้รับรางวัลเหรียญทองระดับภาค", "img": "https://images.unsplash.com/photo-1532094349884?auto=format&fit=crop&w=1200&q=80", "local": "images/project-1-large.jpg"}, {"t": "แอปพลิเคชันจัดการขยะในโรงเรียน", "c": "วิชาการ", "d": "พัฒนาเว็บแอปติดตามปริมาณขยะแยกประเภทในโรงเรียน ใช้ HTML, JavaScript และ Google Sheets ลดขยะลง 20% ใน 1 ภาคเรียน", "img": "https://images.unsplash.com/photo-1517694712202?auto=format&fit=crop&w=1200&q=80", "local": "images/project-2-large.jpg"}, {"t": "งานวิจัย: พฤติกรรมการอ่านของวัยรุ่น", "c": "วิชาการ", "d": "งานวิจัยเชิงสำรวจจากกลุ่มตัวอย่าง 300 คน วิเคราะห์ข้อมูลด้วยสถิติเชิงพรรณนา นำเสนอในงานประชุมวิชาการนักเรียน", "img": "https://images.unsplash.com/photo-1456513080510?auto=format&fit=crop&w=1200&q=80", "local": "images/project-3-large.jpg"}, {"t": "ค่ายอาสาพัฒนาชุมชน", "c": "กิจกรรม/สร้างสรรค์", "d": "หัวหน้าทีมค่ายอาสา 5 วัน สร้างห้องสมุดเคลื่อนที่ให้โรงเรียนในพื้นที่ห่างไกล มีนักเรียนร่วมกิจกรรม 40 คน", "img": "https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1200&q=80", "local": "images/project-4-large.jpg"}, {"t": "ออกแบบโปสเตอร์รณรงค์ลดโลกร้อน", "c": "กิจกรรม/สร้างสรรค์", "d": "ผลงานออกแบบกราฟิกด้วย Canva และ Illustrator ชนะเลิศการประกวดโปสเตอร์ระดับจังหวัด", "img": "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1200&q=80", "local": "images/project-5-large.jpg"}, {"t": "ทีมแข่งขันโครงงานนวัตกรรม", "c": "กิจกรรม/สร้างสรรค์", "d": "ร่วมทีม 4 คน พัฒนาต้นแบบอุปกรณ์ประหยัดพลังงาน เข้ารอบ 10 ทีมสุดท้ายระดับประเทศ", "img": "https://images.unsplash.com/photo-1519389950473?auto=format&fit=crop&w=1200&q=80", "local": "images/project-6-large.jpg"}];
+const cards=document.querySelectorAll('.proj'),modal=document.getElementById('modal');
+document.querySelectorAll('.fbtn').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.fbtn').forEach(x=>x.className='fbtn px-4 py-2 rounded-full bg-white text-navy border text-sm');
+ b.className='fbtn px-4 py-2 rounded-full bg-navy text-white text-sm';
+ cards.forEach(c=>c.style.display=(b.dataset.f==='all'||c.dataset.cat===b.dataset.f)?'':'none');});
+document.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{
+ const p=projects[b.dataset.i];mImg.src=p.img;mImg.alt=p.t;mCat.textContent=p.c;mTitle.textContent=p.t;mDesc.textContent=p.d;modal.classList.remove('hidden');});
+const close=()=>modal.classList.add('hidden');
+mClose.onclick=close;modal.onclick=e=>{if(e.target===modal)close()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+</script>
+</body>
+</html>
